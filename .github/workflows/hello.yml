@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Print Hello World
-        run: ceho "Hello World"
+        run: echo "Hello World"
 
       - name: Print Date
         run: date
